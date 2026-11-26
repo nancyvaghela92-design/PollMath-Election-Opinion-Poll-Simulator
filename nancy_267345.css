@@ -1,0 +1,64 @@
+
+/* Page Background */
+body {
+    background-color: lightpink;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+/* Profile Image */
+img {
+    width: 150px;
+    height: 150px;
+    border: 3px solid black;
+    border-radius: 50%;
+}
+
+/* Paragraph */
+p {
+    color: darkred;
+    font-size: 18px;
+}
+
+/* Hobbies */
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+/* Table */
+table {
+    border: 2px solid black;
+    border-collapse: collapse;
+    margin: auto;
+    width: 60%;
+}
+
+/* Table Cells */
+th, td {
+    border: 2px solid black;
+    padding: 10px;
+}
+
+/* Table Header */
+th {
+    background-color: purple;
+    color: white;
+}
+
+/* Table Data */
+td {
+    background-color: white;
+}
+
+/* Link */
+a {
+    color: blue;
+    font-size: 18px;
+}
