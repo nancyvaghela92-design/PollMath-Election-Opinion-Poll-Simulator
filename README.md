@@ -528,13 +528,19 @@ Possible future enhancements include:
 
 The PowerPoint presentation explains the project concept, objectives, technologies, implementation, and statistical experiments.
 
-📊 **[View PollMath PowerPoint Presentation](presentation/PollMath_Presentation.pptx)**
+📊 **[View PollMath PowerPoint Presentation](PollMath.pptx)**
 
 ---
 
 # 18. Author
 
-**Developed as a BTech Information Technology project.**
+**Developed as a BTech Information Technology project by
+vyas jainam
+vaghela nancy
+vala dhruv
+patel feni
+purvrajsingh
+varmora darshan.**
 
 **Project Name:** PollMath – Election and Opinion Poll Simulator
 
