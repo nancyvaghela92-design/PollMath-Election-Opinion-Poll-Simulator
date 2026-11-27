@@ -528,7 +528,7 @@ Possible future enhancements include:
 
 The PowerPoint presentation explains the project concept, objectives, technologies, implementation, and statistical experiments.
 
-📊 **[View PollMath PowerPoint Presentation](PollMath.pptx)**
+📊 **[View PollMath PowerPoint Presentation](PollMath.pdf)**
 
 ---
 
