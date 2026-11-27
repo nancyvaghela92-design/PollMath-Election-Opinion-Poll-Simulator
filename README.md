@@ -54,10 +54,6 @@ It also demonstrates important concepts such as:
 PollMath uses fictional political parties and simulated voter preferences. It is designed for educational purposes and does not predict real election results.
 
 ---
-## Screenshots
-
-### Home Dashboard
-![PollMath Dashboard](dashboard.png)
 
 # 2. About the Project
 
@@ -147,19 +143,12 @@ The application provides an interactive web interface for exploring election and
 
 ### 4.1 Dashboard
 
-![PollMath Dashboard](screenshots/dashboard.png)
+![PollMath Dashboard](dashboard.png)
 
 ### 4.2 Election Simulator
 
-![Election Simulator](screenshots/election-simulator.png)
+![Election Simulator](election-simulator.png)
 
-### 4.3 Opinion Poll Lab
-
-![Opinion Poll Lab](screenshots/opinion-poll.png)
-
-### 4.4 Results and Analysis
-
-![Results Dashboard](screenshots/results.png)
 
 ---
 
