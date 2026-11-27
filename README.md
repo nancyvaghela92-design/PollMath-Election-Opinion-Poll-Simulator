@@ -535,12 +535,12 @@ The PowerPoint presentation explains the project concept, objectives, technologi
 # 18. Author
 
 **Developed as a BTech Information Technology project by
-vyas jainam
-vaghela nancy
-vala dhruv
-patel feni
-purvrajsingh
-varmora darshan.**
+-vyas jainam
+-vaghela nancy
+-vala dhruv
+-patel feni
+-purvrajsingh
+-varmora darshan.**
 
 **Project Name:** PollMath – Election and Opinion Poll Simulator
 
